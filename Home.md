@@ -1,3 +1,6 @@
+# News Search App
+The New York Times API를 사용한 뉴스 기사 검색 웹앱을 리액트로 개발하는 미니 프로젝트의 기록입니다.
+
 # ✅ 요구사항
 
 ### 필수 요구사항 - Routing
@@ -26,26 +29,6 @@
 - [ ] clip된 기사들은 브라우저를 재시작하여도 유지된다.
 - [ ] 기사를 unclip 하면 더는 "/clip"에서 확인할 수 없다.
 
-# 🛠️ 기능
-
-- routes
-  - main page와 clipped page로 나눈다.
-- axio
-  - get api로 데이터를 받아온다.
-  - post api로 받아온 데이터를 보여준다.
-- setTimeout()
-  - 검색시 0.5초를 계산한다.
-- Intersection Observer API
-  - 무한 스크롤이 가능하다.
-- toggle
-  - 모든 기사에 clip 버튼을 생성한다.
-- href, target
-  - 모든 기사에 해당 페이지 링크 연결하여 새 페이지로 연다.
-- local storage
-  - 클립된 뉴스를 저장한다.
-- redux toolkit
-  - 상태 관리를 한다.
-
 # 🎨 Design Prototype
 
 - main page
@@ -55,16 +38,3 @@
 - clipped page
 
 ![image](https://user-images.githubusercontent.com/107878466/186596013-46941b4e-489b-42b2-b4be-3c2662f301f0.png)
-
-# 📜 git commit rules
-
-- Feat : 코드나 테스트를 추가했을 때
-- Fix : 버그를 수정했을 때
-- Remove : 코드를 제거했을 때
-- Update : 코드보다는 문서나 라이브러리 등을 보완했을 때
-- Docs : 문서를 수정했을 때
-- Style : 코드 포맷팅에 대한 부분 변경, CSS 등
-- Rename : 이름을 변경했을 때
-- Move : 코드를 이동할 때
-- refac : 코드 리팩토링
-
