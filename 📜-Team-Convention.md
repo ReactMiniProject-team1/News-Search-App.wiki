@@ -1,4 +1,4 @@
-# Commit Convention
+### Commit Convention
 
 - Prefix
   - Feat 코드나 테스트를 추가했을 때
@@ -11,5 +11,5 @@
   - Move : 코드를 이동할 때
   - Refac : 코드 리팩토링
 
-# Code Convention
+### Code Convention
 ESLint + Prettier 조합을 사용합니다.
