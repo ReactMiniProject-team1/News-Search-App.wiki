@@ -1,4 +1,4 @@
-# News Search App
+# 🖥️ News Search App
 The New York Times API를 사용한 뉴스 기사 검색 웹앱을 리액트로 개발하는 미니 프로젝트의 기록입니다.
 
 # ✅ 요구사항
