@@ -12,4 +12,11 @@
   - Refac : 코드 리팩토링
 
 ### Code Convention
-ESLint + Prettier 조합을 사용합니다.
+함수식 설정
+```js
+export default function Header() {
+    return (
+      <HeaderWrapper></HeaderWrapper>
+    );
+}
+```
