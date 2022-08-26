@@ -1,7 +1,7 @@
 ### Commit Convention
 
 - Prefix
-  - Feat 코드나 테스트를 추가했을 때
+  - Feat : 코드나 테스트를 추가했을 때
   - Fix : 버그를 수정했을 때
   - Remove : 코드를 제거했을 때
   - Update : 코드보다는 문서나 라이브러리 등을 보완했을 때
@@ -21,32 +21,15 @@ export default function Header() {
 }
 ```
 - 스타일 컴포넌트`<ItemSt />`와 컴포넌트`<Item />`명명 방식
+
+- .prettierrc
 ```js
-const ArticleItemSt = styled.li`
-  margin: 1rem;
-  padding-right: 1rem;
-  border-right: 1px solid #ccc;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  &:nth-child(3n) {
-    border: none;
-  }
-`;
-```
-```js
-export default function ArticleItem() {
-  return (
-    <ArticleItemSt>
-      <ArticleHeaderSt>
-        <h2>title</h2>
-        <button type="button"></button>
-      </ArticleHeaderSt>
-      <ArticleBodySt>
-        <p>content</p>
-        <span>date</span>
-      </ArticleBodySt>
-    </ArticleItemSt>
-  );
+{
+  "singleQuote": false,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 80
 }
 ```
