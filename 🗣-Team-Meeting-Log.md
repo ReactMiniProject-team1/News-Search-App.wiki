@@ -10,3 +10,13 @@
     - 파일구조 설정
     - component 별 역할 분담
     - 공통 css 설정 styled component
+
+### 2nd
+
+- 2022.08.26 금요일
+- 줌 소회의실 1
+- 회의 내용
+  - 프로젝트를 위한 개인 공부 (redux-toolkit, react-redux, axios)
+    - redux 구조 작성
+    - axios api 호출 함수 작성
+    - .prettierrc 파일 작성
