@@ -27,9 +27,9 @@
 - 패스트 캠퍼스 D 강의실
 - 회의 내용
   - 기능 역할 분담
-    - 프로젝트 총괄 redux store: `다혜`님 
-    - Input field: `지엽`님
-    - Bookmark toggle: `수빈`님 
-    - clipped: `지우`님
+    - 프로젝트 총괄 redux store: `다혜`
+    - Input field: `지엽`
+    - Bookmark toggle: `수빈` 
+    - clipped: `지우`
     - Infinite Scroll: `진주`
   - 프로젝트를 위한 개인 공부
