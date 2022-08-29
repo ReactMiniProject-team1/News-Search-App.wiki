@@ -20,3 +20,15 @@
     - redux 구조 작성
     - axios api 호출 함수 작성
     - .prettierrc 파일 작성
+
+### 3rd
+
+- 2022.08.29 월요일
+- 패스트 캠퍼스 D 강의실
+- 회의 내용
+  - 기능 역할 분담
+    - Input field
+    - Bookmark toggle
+    - clipped
+    - Infinite Scroll
+  - 프로젝트를 위한 개인 공부
